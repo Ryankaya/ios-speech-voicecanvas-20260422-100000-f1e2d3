@@ -1,0 +1,406 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06E69574479F8D61CCE96EF8 /* TranscriptionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 763B22D31AD3CFE9B13CB61D /* TranscriptionDetailView.swift */; };
+		0BB15D11B7FFEC3E5292DA5F /* WaveformView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9395F75372AE37484DA303C0 /* WaveformView.swift */; };
+		0C8FBB36341FB8B10F24B689 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E658AE8E6B6738D5CE3DF168 /* Assets.xcassets */; };
+		19FC1D9B0D62EE84E5958E2E /* SpeechLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 120D4DCC5E83214AC5059570 /* SpeechLanguage.swift */; };
+		3FF727013A8F59F6B7CF8BE5 /* TranscriptionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A3DB9148BDDEC6FEEED6E9F /* TranscriptionListView.swift */; };
+		8E19982E61F25503676EC15A /* SpeechViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E77C94627FBAC464B9661CE9 /* SpeechViewModel.swift */; };
+		A8432844B88D8F3A43CAF4E1 /* RecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EC54002C49DF96FA06338D9 /* RecordingView.swift */; };
+		A9FD589EC020A206542E2379 /* RecordingState.swift in Sources */ = {isa = PBXBuildFile; fileRef = C891D0E130B9E8E580C36427 /* RecordingState.swift */; };
+		B41EB168898B697E5BF60038 /* Transcription.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FFA27BC8152F98A6ED91314 /* Transcription.swift */; };
+		B464D0193A1FEF7936D8F8FE /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B6B9DD4EF60C5D08058AEAE /* ContentView.swift */; };
+		CCD0F916948CF7D994056A1B /* LanguagePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 170D37105CD09BC3DAEBEF36 /* LanguagePickerView.swift */; };
+		DE33510A08EAF7B4DCD79586 /* VoiceCanvasApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F468E5039C3582F9C599592 /* VoiceCanvasApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0C4FBB36AE6295AFC7F0EB00 /* VoiceCanvas.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = VoiceCanvas.entitlements; sourceTree = "<group>"; };
+		120D4DCC5E83214AC5059570 /* SpeechLanguage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechLanguage.swift; sourceTree = "<group>"; };
+		170D37105CD09BC3DAEBEF36 /* LanguagePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguagePickerView.swift; sourceTree = "<group>"; };
+		2EC54002C49DF96FA06338D9 /* RecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingView.swift; sourceTree = "<group>"; };
+		4B433B408418E63159A5F872 /* VoiceCanvas.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = VoiceCanvas.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5B6B9DD4EF60C5D08058AEAE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		5F468E5039C3582F9C599592 /* VoiceCanvasApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceCanvasApp.swift; sourceTree = "<group>"; };
+		5FFA27BC8152F98A6ED91314 /* Transcription.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transcription.swift; sourceTree = "<group>"; };
+		763B22D31AD3CFE9B13CB61D /* TranscriptionDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptionDetailView.swift; sourceTree = "<group>"; };
+		8A3DB9148BDDEC6FEEED6E9F /* TranscriptionListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptionListView.swift; sourceTree = "<group>"; };
+		9395F75372AE37484DA303C0 /* WaveformView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaveformView.swift; sourceTree = "<group>"; };
+		A166A022D3DC2F8F2BA70366 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C891D0E130B9E8E580C36427 /* RecordingState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingState.swift; sourceTree = "<group>"; };
+		E658AE8E6B6738D5CE3DF168 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E77C94627FBAC464B9661CE9 /* SpeechViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechViewModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		09B1E2B7AE28CC359D67BF83 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				5F468E5039C3582F9C599592 /* VoiceCanvasApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		0BA90327A10F60F6CCCEF3DF /* Transcriptions */ = {
+			isa = PBXGroup;
+			children = (
+				763B22D31AD3CFE9B13CB61D /* TranscriptionDetailView.swift */,
+				8A3DB9148BDDEC6FEEED6E9F /* TranscriptionListView.swift */,
+			);
+			path = Transcriptions;
+			sourceTree = "<group>";
+		};
+		46D3F31B0981DB78B8EB9B53 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				170D37105CD09BC3DAEBEF36 /* LanguagePickerView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		57E0A442757BF57148233522 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				E77C94627FBAC464B9661CE9 /* SpeechViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		6ACC36C41D492BBD005446DA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4B433B408418E63159A5F872 /* VoiceCanvas.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		94D76E9985F30ACB95CA778F /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				C891D0E130B9E8E580C36427 /* RecordingState.swift */,
+				120D4DCC5E83214AC5059570 /* SpeechLanguage.swift */,
+				5FFA27BC8152F98A6ED91314 /* Transcription.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		9747B2E810FBD37790F2BDEA /* Recording */ = {
+			isa = PBXGroup;
+			children = (
+				2EC54002C49DF96FA06338D9 /* RecordingView.swift */,
+				9395F75372AE37484DA303C0 /* WaveformView.swift */,
+			);
+			path = Recording;
+			sourceTree = "<group>";
+		};
+		B752ED432D0776D2AFFB40E9 /* VoiceCanvas */ = {
+			isa = PBXGroup;
+			children = (
+				E658AE8E6B6738D5CE3DF168 /* Assets.xcassets */,
+				A166A022D3DC2F8F2BA70366 /* Info.plist */,
+				0C4FBB36AE6295AFC7F0EB00 /* VoiceCanvas.entitlements */,
+				09B1E2B7AE28CC359D67BF83 /* App */,
+				94D76E9985F30ACB95CA778F /* Models */,
+				57E0A442757BF57148233522 /* ViewModels */,
+				C8352F81DFD29C7B47B81312 /* Views */,
+			);
+			path = VoiceCanvas;
+			sourceTree = "<group>";
+		};
+		C8352F81DFD29C7B47B81312 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5B6B9DD4EF60C5D08058AEAE /* ContentView.swift */,
+				9747B2E810FBD37790F2BDEA /* Recording */,
+				46D3F31B0981DB78B8EB9B53 /* Settings */,
+				0BA90327A10F60F6CCCEF3DF /* Transcriptions */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E946149C57B08278B999AAC9 = {
+			isa = PBXGroup;
+			children = (
+				B752ED432D0776D2AFFB40E9 /* VoiceCanvas */,
+				6ACC36C41D492BBD005446DA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6165B241B3198D436E85F087 /* VoiceCanvas */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4E5B693A13DF9B78A8CA7E3A /* Build configuration list for PBXNativeTarget "VoiceCanvas" */;
+			buildPhases = (
+				37A8FD1BC3C3783C2D5A07F6 /* Sources */,
+				0D15F3316A783CE98A8A72D6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VoiceCanvas;
+			packageProductDependencies = (
+			);
+			productName = VoiceCanvas;
+			productReference = 4B433B408418E63159A5F872 /* VoiceCanvas.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CA21C121B6CEFFAA18C73A71 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					6165B241B3198D436E85F087 = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = B2EDAAC9A8DE37127CD9173F /* Build configuration list for PBXProject "VoiceCanvas" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E946149C57B08278B999AAC9;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6165B241B3198D436E85F087 /* VoiceCanvas */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0D15F3316A783CE98A8A72D6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C8FBB36341FB8B10F24B689 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		37A8FD1BC3C3783C2D5A07F6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B464D0193A1FEF7936D8F8FE /* ContentView.swift in Sources */,
+				CCD0F916948CF7D994056A1B /* LanguagePickerView.swift in Sources */,
+				A9FD589EC020A206542E2379 /* RecordingState.swift in Sources */,
+				A8432844B88D8F3A43CAF4E1 /* RecordingView.swift in Sources */,
+				19FC1D9B0D62EE84E5958E2E /* SpeechLanguage.swift in Sources */,
+				8E19982E61F25503676EC15A /* SpeechViewModel.swift in Sources */,
+				B41EB168898B697E5BF60038 /* Transcription.swift in Sources */,
+				06E69574479F8D61CCE96EF8 /* TranscriptionDetailView.swift in Sources */,
+				3FF727013A8F59F6B7CF8BE5 /* TranscriptionListView.swift in Sources */,
+				DE33510A08EAF7B4DCD79586 /* VoiceCanvasApp.swift in Sources */,
+				0BB15D11B7FFEC3E5292DA5F /* WaveformView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2817921C386BC4F5C6C2BECC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = VoiceCanvas/VoiceCanvas.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = VoiceCanvas/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.voicecanvas;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		660104C5CB75E772E46F8E6E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C389CF5660D62C7AEE68BE20 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = VoiceCanvas/VoiceCanvas.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = VoiceCanvas/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.voicecanvas;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EE9944691A7898A0F727DE94 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4E5B693A13DF9B78A8CA7E3A /* Build configuration list for PBXNativeTarget "VoiceCanvas" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C389CF5660D62C7AEE68BE20 /* Debug */,
+				2817921C386BC4F5C6C2BECC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B2EDAAC9A8DE37127CD9173F /* Build configuration list for PBXProject "VoiceCanvas" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				660104C5CB75E772E46F8E6E /* Debug */,
+				EE9944691A7898A0F727DE94 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CA21C121B6CEFFAA18C73A71 /* Project object */;
+}

@@ -1,0 +1,30 @@
+name: VoiceCanvas
+options:
+  bundleIdPrefix: com.ryankaya
+  deploymentTarget:
+    iOS: "16.2"
+  xcodeVersion: "15.0"
+targets:
+  VoiceCanvas:
+    type: application
+    platform: iOS
+    sources:
+      - VoiceCanvas
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ryankaya.voicecanvas
+        SWIFT_VERSION: 5.9
+        TARGETED_DEVICE_FAMILY: "1,2"
+        DEVELOPMENT_TEAM: ""
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    info:
+      path: VoiceCanvas/Info.plist
+      properties:
+        NSSpeechRecognitionUsageDescription: "VoiceCanvas uses speech recognition to transcribe your voice in real time."
+        NSMicrophoneUsageDescription: "VoiceCanvas needs microphone access to capture audio for transcription."
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    entitlements:
+      path: VoiceCanvas/VoiceCanvas.entitlements
